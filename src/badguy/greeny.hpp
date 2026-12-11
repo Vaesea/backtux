@@ -34,7 +34,6 @@ public:
   virtual bool is_snipable() const override { return true; }
   virtual bool is_freezable() const override { return true; }
 
-  GameObjectTypes get_types() const override;
   std::string get_default_sprite_name() const override;
 
 protected:
