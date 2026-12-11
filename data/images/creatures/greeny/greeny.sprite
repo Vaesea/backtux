@@ -1,0 +1,35 @@
+(supertux-sprite
+  (action
+    (name "left")
+    (hitbox 7 24 32 32)
+    (images "walk-1.png"
+            "walk-0.png"
+            "walk-2.png"
+            "walk-0.png")
+  )
+  (action
+    (name "right")
+    (hitbox 7 24 32 32)
+    (mirror-action "left")
+  )
+  (action
+    (name "squished-left")
+    (hitbox 7 24 32 32)
+    (images "squished.png")
+  )
+  (action
+    (name "squished-right")
+    (hitbox 7 24 32 32)
+    (mirror-action "squished-left")
+  )
+  (action
+    (name "iced-left")
+    (hitbox 7 24 32 32)
+    (images "frozen.png")
+  )
+  (action
+    (name "iced-right")
+    (hitbox 7 24 32 32)
+    (mirror-action "iced-left")
+  )
+)

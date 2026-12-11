@@ -61,8 +61,8 @@
     (class "fish-jumping")
     (icon "images/creatures/fish/forest/left-0.png"))
   (object
-    (class "viciousivy")
-    (icon "images/creatures/vicious_ivy/left-0.png"))
+    (class "greeny")
+    (icon "images/creatures/greeny/walk-0.png"))
   (object
     (class "walkingleaf")
     (icon "images/creatures/walkingleaf/left-0.png"))
