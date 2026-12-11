@@ -40,12 +40,6 @@ Greeny::get_default_sprite_name() const
 }
 
 bool
-Greeny::is_freezable() const
-{
-  return true;
-}
-
-bool
 Greeny::collision_squished(MovingObject& object)
 {
   if (m_frozen)
